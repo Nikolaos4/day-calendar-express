@@ -1,0 +1,5 @@
+node_modules/
+build/
+frontend/build/
+.DS_Store
+.env

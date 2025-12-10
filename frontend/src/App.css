@@ -1,0 +1,55 @@
+.App {
+  text-align: center;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+  background: #f4f7fa;
+  min-height: 100vh;
+}
+
+header h1 {
+  color: #2c3e50;
+}
+
+.inputs {
+  margin: 30px 0;
+}
+
+.inputs label {
+  margin: 0 15px;
+  font-size: 18px;
+}
+
+.inputs input {
+  padding: 10px;
+  width: 80px;
+  font-size: 18px;
+  margin-left: 10px;
+}
+
+.event-list {
+  text-align: left;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.event-list h3 {
+  color: #3498db;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 10px;
+}
+
+.event-list ul {
+  padding-left: 20px;
+}
+
+.event-list li {
+  margin: 12px 0;
+  padding: 8px;
+  background: #ecf0f1;
+  border-radius: 5px;
+}
